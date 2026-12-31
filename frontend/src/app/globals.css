@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+  --card: 222 47% 13%;
+  --card-foreground: 210 40% 98%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 217 33% 25%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217 33% 25%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 217 91% 60%;
+  --accent-foreground: 210 40% 98%;
+  --border: 217  33% 25%;
+  --input: 217  33% 25%;
+  --ring: 217 91% 60%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.field {
+  width: 100%;
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.6rem;
+  background: hsl(var(--background));
+  padding: 0.72rem 0.85rem;
+  color: hsl(var(--foreground));
+  outline: none;
+}
+.field:focus { border-color: hsl(var(--ring)); box-shadow: 0 0 0 3px hsl(var(--ring) / 0.12); }
+.panel { border: 1px solid hsl(var(--border)); border-radius: 0.85rem; background: hsl(var(--card)); padding: 1.25rem; }
+.button-primary { border-radius: 0.6rem; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); padding: 0.72rem 1rem; font-size: 0.875rem; font-weight: 600; }
+.button-primary:disabled { opacity: 0.6; }
+.badge { display: inline-flex; border-radius: 999px; background: hsl(var(--secondary)); padding: 0.25rem 0.55rem; font-size: 0.75rem; text-transform: capitalize; color: hsl(var(--secondary-foreground)); }
+.empty { text-align: center; color: hsl(var(--muted-foreground)); }

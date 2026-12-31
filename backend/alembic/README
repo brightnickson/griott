@@ -1,0 +1,32 @@
+# Alembic Migrations
+
+This directory contains Alembic migration scripts for the GRIOT database.
+
+## Creating a New Migration
+
+To create a new migration after making changes to the models:
+
+```bash
+cd backend
+alembic revision --autogenerate -m "description of changes"
+```
+
+## Running Migrations
+
+To apply pending migrations:
+
+```bash
+cd backend
+alembic upgrade head
+```
+
+To rollback to a previous migration:
+
+```bash
+cd backend
+alembic downgrade <revision_id>
+```
+
+## Initial Migration
+
+The initial migration will be created to set up all database tables defined in the models.
